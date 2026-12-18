@@ -23,7 +23,7 @@ I'm Vedaprakash, a technology enthusiast focused on building useful developer to
 | :--- | :--- | :--- |
 | **[X Utility](https://github.com/vedaprakashkamaraj/xulity)** | Cross-platform terminal toolbox for installing applications and performing system tasks on Windows, Linux, and macOS. | Python |
 | **[X Utility Website](https://github.com/vedaprakashkamaraj/xutility-website)** | Official project website with a Matrix-inspired introduction and release-aware downloads. | Next.js, TypeScript |
-| **[Momos](https://github.com/vedaprakashkamaraj/momos)** | A calm, TV-style desktop launcher for streaming apps. | JavaScript, Tauri |
+| **[ZeroOS](https://github.com/vedaprakashkamaraj/zeroos)** | A minimal, privacy-friendly TV-style launcher for streaming apps on Linux, Windows, and macOS. | Rust, Tauri, JavaScript |
 | **[DWM Debian](https://github.com/vedaprakashkamaraj/dwm-debian)** | A repository focused on the DWM window manager and Debian. | C |
 | **[Portfolio](https://github.com/vedaprakashkamaraj/portfolio)** | A personal portfolio featuring an interactive 3D network and creative web presentation. | HTML, CSS, JavaScript, Three.js |
 
